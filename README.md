@@ -52,6 +52,21 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Optional: Impeccable for Pi
+
+Impeccable is a local design tool, not a dependency of the site. To install it,
+run this from the repository root:
+
+```sh
+npx impeccable install
+```
+
+Select **Pi** and a project-local installation when prompted. Restart Pi in this
+repository and run `/impeccable init` to set up the project's design context.
+Keep the installed skill files out of commits; if they appear under
+`.pi/skills/impeccable/`, add that path to `.git/info/exclude` to hide them locally.
+See the [official installation instructions](https://impeccable.style/).
+
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
