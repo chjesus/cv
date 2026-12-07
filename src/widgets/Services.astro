@@ -47,7 +47,7 @@ const services = [
       </div>
     </div>
 
-    <div class="services-grid grid grid-cols-3 gap-[2.4rem] max-[900px]:grid-cols-1">
+    <div class="services-grid grid grid-cols-[repeat(auto-fit,minmax(min(100%,32rem),1fr))] gap-[2.4rem] max-[900px]:grid-cols-1">
       {services.map((service) => (
         <article
           class:list={[

@@ -33,7 +33,7 @@ try {
       </p>
     )}
 
-    <div class="portfolio-grid grid grid-cols-3 gap-[2.4rem] max-[900px]:grid-cols-2 max-[640px]:grid-cols-1">
+    <div class="portfolio-grid grid grid-cols-[repeat(auto-fit,minmax(min(100%,32rem),1fr))] gap-[2.4rem] max-[640px]:grid-cols-1">
       {projects.map((project, index) => (
         <CardProject
           date={formatProjectDate(project.date)}
