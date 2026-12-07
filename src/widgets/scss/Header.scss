@@ -1,76 +1,97 @@
 .hero {
-  min-height: 0;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
   text-align: center;
 
-  @media (min-width: 992px) {
-    display: flex;
-    align-items: center;
-    min-height: 92rem;
+  @media (min-width: 901px) {
     text-align: left;
   }
 
-  &-grid {
-    display: grid;
+  &-shell {
     position: relative;
+  }
+
+  &-grid {
+    position: relative;
+    display: grid;
     align-items: center;
-    gap: 2.4rem;
-    @media (min-width: 900px) {
-      grid-template-columns: minmax(0, 7fr) minmax(34rem, 5fr);
+    gap: clamp(3.2rem, 5vw, 6.4rem);
+
+    @media (min-width: 901px) {
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     }
   }
 
   &-copy {
     align-items: center;
+    gap: 1.6rem;
 
-    @media (min-width: 992px) {
+    @media (min-width: 901px) {
       align-items: flex-start;
     }
   }
-  &-shell {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    padding: 15px 0;
+
+  &-title {
+    max-width: 18ch;
+    font-size: clamp(3.2rem, 1.8rem + 3vw, 6rem);
+    line-height: 1.12;
+    text-wrap: balance;
+
+    &__accent {
+      color: var(--primary);
+    }
+  }
+
+  &-description {
+    max-width: 56ch;
+    margin: 0;
+  }
+
+  &-actions {
+    justify-content: center;
+    gap: 1.2rem;
+    margin-block-start: 0.8rem;
+
+    @media (min-width: 901px) {
+      justify-content: flex-start;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 4px;
+    }
   }
 
   &-glow {
     position: absolute;
+    top: 50%;
     left: 50%;
-    top: 46%;
     width: min(80rem, 80vw);
-    height: min(80rem, 80vw);
+    aspect-ratio: 1;
     border-radius: 999px;
     background: radial-gradient(
       circle,
       rgba(160, 120, 255, 0.15),
       transparent 70%
     );
-    filter: blur(60px);
     transform: translate(-50%, -50%);
     pointer-events: none;
   }
 
   &-visual {
-    width: min(100%, 42rem);
-    height: 24rem;
-    margin: 1rem auto 0;
-
-    @media (min-width: 640px) {
-      width: min(100%, 54rem);
-      height: 32rem;
-    }
-
-    @media (min-width: 901px) {
-      width: auto;
-      height: 50rem;
-      margin: 0;
-    }
+    width: min(100%, 48rem);
+    margin-inline: auto;
 
     &__inner {
-      border-radius: 1.6rem;
-      background: rgba(31, 30, 45, 0.38);
-      place-items: center;
+      position: relative;
       display: grid;
+      place-items: center;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: 1.6rem;
+      background: var(--surface-container);
     }
 
     &__wash {
@@ -81,12 +102,14 @@
         rgba(208, 188, 255, 0.1),
         rgba(251, 171, 255, 0.1)
       );
-      opacity: 0.55;
+      pointer-events: none;
     }
 
     &__image {
-      opacity: 0.86;
-      mix-blend-mode: screen;
+      position: relative;
+      display: block;
+      width: 86%;
+      height: 86%;
     }
   }
 }
