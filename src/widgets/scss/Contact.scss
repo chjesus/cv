@@ -1,83 +1,77 @@
 .contact {
-  &-copy {
-    p {
-      max-width: 64rem;
+  &-grid {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: clamp(2.4rem, 5vw, 6.4rem);
+
+    @media (max-width: 900px) {
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 
-  &-form {
-    span {
-      color: var(--text-muted);
-      font-family: var(--font-jetbrains-mono);
-      font-size: 1.3rem;
+  &-copy p {
+    max-width: 64rem;
+  }
+
+  &-links {
+    display: grid;
+    gap: 1.2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &-link {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1.4rem;
+    min-height: 4.4rem;
+    padding: 1.4rem 1.8rem;
+    border: 1px solid var(--glass-border);
+    border-radius: 1.2rem;
+    background: var(--surface-container);
+    color: var(--text-primary);
+    font-family: var(--font-inter);
+    font-size: 1.6rem;
+    line-height: 1.45;
+    text-decoration: none;
+
+    &:hover {
+      border-color: var(--primary);
     }
 
-    input,
-    textarea {
-      width: 100%;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 1.2rem;
-      background: var(--font-jetbrains-mono);
-      padding: 1.4rem 1.6rem;
-      color: var(--text-primary);
-      font-size: 1.6rem;
-      transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease,
-        background 0.2s ease;
-
-      &:focus {
-        outline: none;
-        border-color: var(--primary-container);
-        background: rgba(8, 6, 16, 0.8);
-        box-shadow: 0 0 0 2px rgba(160, 120, 255, 0.2);
-      }
+    &:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
     }
 
-    textarea {
-      min-height: 15rem;
-      resize: vertical;
+    svg {
+      width: 2.4rem;
+      height: 2.4rem;
+      color: var(--primary);
     }
 
-    button:disabled {
-      cursor: not-allowed;
-      opacity: 0.7;
-    }
-
-    &__status {
-      min-height: 2.4rem;
-      margin: -0.8rem 0 0;
+    &__detail {
+      display: block;
       color: var(--text-muted);
       font-size: 1.4rem;
-      line-height: 1.5;
-
-      &[data-state='success'] {
-        color: var(--primary);
-      }
-
-      &[data-state='error'] {
-        color: var(--magenta-spark);
-      }
-    }
-  }
-
-  &-visual {
-    &__glow {
-      position: absolute;
-      inset: 0;
-      border-radius: 999px;
-      background: linear-gradient(
-        45deg,
-        rgba(208, 188, 255, 0.1),
-        rgba(251, 171, 255, 0.1)
-      );
-      filter: blur(48px);
+      overflow-wrap: anywhere;
     }
 
-    &__card {
-      border-radius: 2.4rem;
-      color: var(--primary);
-      font-size: 7.2rem;
+    &--primary {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: var(--bg-obsidian);
+
+      &:hover {
+        border-color: var(--magenta-spark);
+        background: var(--magenta-spark);
+      }
+
+      svg,
+      .contact-link__detail {
+        color: inherit;
+      }
     }
   }
 }
