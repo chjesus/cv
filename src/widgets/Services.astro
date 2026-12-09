@@ -5,14 +5,14 @@ import Container from '@app/layout/ui/Container.astro'
 
 const services = [
   {
-    icon: 'heroicons:window-20-solid',
+    icon: 'mdi:application-braces',
     title: 'Desarrollo Frontend',
     description:
       'Construyendo interfaces modernas, responsivas y escalables con foco en rendimiento y experiencia de usuario.',
     items: ['ReactJS', 'HTML/CSS', 'Arquitectura frontend'],
   },
   {
-    icon: 'heroicons:device-phone-mobile-20-solid',
+    icon: 'mdi:cellphone-cog',
     title: 'Aplicaciones Móviles',
     description:
       'Construyendo aplicaciones móviles multiplataforma fluidas e intuitivas para iOS y Android.',
@@ -20,7 +20,7 @@ const services = [
     isHidden: true,
   },
   {
-    icon: 'heroicons:code-bracket-20-solid',
+    icon: 'mdi:code',
     title: 'Arquitectura de Interfaces',
     description:
       'Diseñando estructuras frontend mantenibles para aplicaciones web modernas, escalables y fáciles de evolucionar.',
@@ -65,7 +65,8 @@ const services = [
           <ul class="relative z-[2] grid gap-[1.2rem]">
             {service.items.map((item) => (
               <li class="flex items-center gap-[1.2rem]">
-                <Icon name="heroicons:chevron-right-20-solid" /> {item}
+                <Icon name="mdi:keyboard-arrow-right" />
+                {item}
               </li>
             ))}
           </ul>

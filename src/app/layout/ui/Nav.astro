@@ -52,10 +52,7 @@ const mobileNavItems = [
         aria-controls="mobile-menu"
         id="menu-open-btn"
       >
-        <Icon
-          class="text-[2.15rem]"
-          name="heroicons:bars-3-center-left-16-solid"
-        />
+        <Icon class="text-6xl" name="mdi:hamburger-open" />
       </button>
     </div>
   </Container>
@@ -80,11 +77,11 @@ const mobileNavItems = [
           aria-label="Cerrar menú de navegación"
           id="menu-close-btn"
         >
-          <Icon class="text-[2rem]" name="heroicons:x-mark-16-solid" />
+          <Icon class="text-[2rem]" name="mdi:close" />
         </button>
       </div>
 
-      <div class="mobile-menu__links" aria-label="Enlaces de navegación móvil">
+      <div class="grid gap-[0.8rem]" aria-label="Enlaces de navegación móvil">
         {mobileNavItems.map((item) => (
           <a class="mobile-menu__item" href={item.href}>
             {item.label}

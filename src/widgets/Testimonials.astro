@@ -47,9 +47,7 @@ const testimonials = [
         <article class="testimonial-card glass-card mouse-track-container group flex flex-col p-[3.2rem] max-[820px]:p-[2.8rem]">
           <div class="glow-overlay" />
           <div class="testimonial-card__stars relative z-[1] mb-[1.6rem] flex gap-[0.4rem]">
-            {Array.from({ length: 5 }).map(() => (
-              <Icon name="heroicons:star-20-solid" />
-            ))}
+            <Icon name="mdi:format-quote-open" class="text-6xl" />
           </div>
           <div
             class:list={[
@@ -83,7 +81,7 @@ const testimonials = [
             rel={testimonial.profileUrl ? 'noopener noreferrer' : undefined}
           >
             <span>Visitar sitio</span>
-            <Icon name="heroicons:arrow-top-right-on-square-20-solid" />
+            <Icon name="mdi:arrow-top-right-thick" />
           </a>
           <div class="testimonial-card__author relative z-[1] flex items-center gap-[1.6rem]">
             <span class="grid h-[4.8rem] w-[4.8rem] place-items-center">
