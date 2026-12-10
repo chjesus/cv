@@ -1,16 +1,14 @@
 .hero {
   display: flex;
   align-items: center;
-  min-height: 100vh;
-  min-height: 100svh;
+  // min-height: 100vh;
+  // min-height: 100svh;
   text-align: center;
+  padding-block: clamp(48px, 10vw, 48px);
 
   @media (min-width: 901px) {
     text-align: left;
-  }
-
-  &-shell {
-    position: relative;
+    padding-block: clamp(120px, 20vw, 120px);
   }
 
   &-grid {
@@ -35,7 +33,7 @@
 
   &-title {
     max-width: 18ch;
-    font-size: clamp(3.2rem, 1.8rem + 3vw, 6rem);
+    font-size: clamp(3.2rem, 1.8rem + 3vw, 8rem);
     line-height: 1.12;
     text-wrap: balance;
 
