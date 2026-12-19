@@ -1,0 +1,43 @@
+---
+import { EXPERIENCE_WORK_LIST } from '../model/work-list'
+import { Icon } from 'astro-icon/components'
+---
+
+{EXPERIENCE_WORK_LIST.map((item) => (
+  <article class="experience__card grid grid-cols-[4rem_1fr] gap-[1.6rem]">
+    <span class="experience__card-icon grid h-[4rem] w-[4rem]">
+      <Icon name="mdi:briefcase" />
+    </span>
+    <div>
+      <h3 class="experience__card-title">{item.place}</h3>
+      <span class="experience__card-period">
+        {item.period}
+        {item.periodLink && (
+          <>
+            {' | '}
+            <a
+              class="experience__card-period__link"
+              href={item.periodLink.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {item.periodLink.label}
+            </a>
+          </>
+        )}
+      </span>
+      <p class="experience__card-info">{item.info}</p>
+      {item.responsibilities && (
+        <ul class="experience__card-responsibilities">
+          {item.responsibilities.map((responsibility) => (
+            <li>{responsibility}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </article>
+))}
+
+<style lang="scss">
+  @use '../scss/WorkExperienceCard.scss';
+</style>

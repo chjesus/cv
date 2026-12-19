@@ -1,0 +1,66 @@
+.experience__card {
+  &-icon {
+    border-radius: 999px;
+    font-size: 1.85rem;
+    line-height: 1;
+    place-items: center;
+    background: rgba(208, 188, 255, 0.1);
+    color: var(--primary);
+  }
+
+  &-title {
+    margin: 0;
+    color: var(--text-primary);
+    font-family: var(--font-sora);
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+
+  &-period {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+    color: var(--text-muted);
+    font-family: var(--font-jetbrains-mono);
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  &-info {
+    margin: 0.8rem 0 0;
+    color: var(--text-muted);
+    font-size: 1.6rem;
+    line-height: 1.6;
+  }
+
+  &-period__link {
+    display: inline-flex;
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    text-underline-offset: 0.3rem;
+    transition:
+      color 180ms ease,
+      text-decoration-color 180ms ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--magenta-spark);
+      text-decoration: underline;
+      text-decoration-color: currentColor;
+    }
+  }
+
+  &-responsibilities {
+    display: grid;
+    gap: 0.8rem;
+    margin: 1.2rem 0 0;
+    padding-left: 1.8rem;
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    line-height: 1.6;
+    list-style: disc;
+  }
+}
