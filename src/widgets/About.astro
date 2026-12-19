@@ -2,6 +2,7 @@
 import CardProfile from '@shared/ui/CardProfile'
 import Container from '@app/layout/ui/Container.astro'
 import { Icon } from 'astro-icon/components'
+import FadeElement from '@shared/ui/FadeElement'
 
 const skills = [
   'catppuccin:html',
@@ -19,40 +20,41 @@ const skills = [
 
 <section class="premium-section about" id="about">
   <Container class="!max-w-[1280px]">
-    <div class="about-grid grid-cols-[minmax(28rem,5fr)_minmax(0,7fr)] max-[820px]:grid-cols-1">
-      <CardProfile client:load />
-      <div class="about-content flex flex-col gap-[2.4rem] max-[820px]:order-1">
-        <span class="premium-badge">Sobre mí</span>
-        <h2 class="premium-title">
-          <span class="text-luminous">JESÚS</span> CHACÓN
-        </h2>
-        <p class="premium-copy">
-          Soy Ingeniero en Informática y Desarrollador Frontend con más de 8
-          años de experiencia creando interfaces modernas, escalables y
-          enfocadas en la experiencia de usuario. Mi trabajo se centra en React,
-          Next.js y Astro, construyendo productos web sólidos con atención al
-          detalle visual y técnico.
-        </p>
-        <p class="premium-copy">
-          Me especializo en crear sistemas de interfaz claros y mantenibles,
-          trabajando con CSS moderno y librerías como MUI y Ant Design. Además,
-          soy entusiasta de las computadoras y los videojuegos, una pasión que
-          alimenta mi curiosidad por la tecnología, el rendimiento y las
-          experiencias digitales bien diseñadas.
-        </p>
-
-        <div class="about-skills mt-[0.8rem] flex flex-col gap-[1.6rem]">
-          <h3 class="about-skills__title">Habilidades</h3>
-          <div class="flex flex-wrap gap-[1.6rem]">
-            {skills.map((skill) => (
-              <span class="about-skill grid place-items-center cursor-pointer">
-                <Icon name={skill} />
-              </span>
-            ))}
+    <FadeElement client:load>
+      <div class="about-grid grid-cols-[minmax(28rem,5fr)_minmax(0,7fr)] max-[820px]:grid-cols-1">
+        <CardProfile client:load />
+        <div class="about-content flex flex-col gap-[2.4rem] max-[820px]:order-1">
+          <span class="premium-badge">Sobre mí</span>
+          <h2 class="premium-title">
+            <span class="text-luminous">JESÚS</span> CHACÓN
+          </h2>
+          <p class="premium-copy">
+            Soy Ingeniero en Informática y Desarrollador Frontend con más de 8
+            años de experiencia creando interfaces modernas, escalables y
+            enfocadas en la experiencia de usuario. Mi trabajo se centra en React,
+            Next.js y Astro, construyendo productos web sólidos con atención al
+            detalle visual y técnico.
+          </p>
+          <p class="premium-copy">
+            Me especializo en crear sistemas de interfaz claros y mantenibles,
+            trabajando con CSS moderno y librerías como MUI y Ant Design. Además,
+            soy entusiasta de las computadoras y los videojuegos, una pasión que
+            alimenta mi curiosidad por la tecnología, el rendimiento y las
+            experiencias digitales bien diseñadas.
+          </p>
+          <div class="about-skills mt-[0.8rem] flex flex-col gap-[1.6rem]">
+            <h3 class="about-skills__title">Habilidades</h3>
+            <div class="flex flex-wrap gap-[1.6rem]">
+              {skills.map((skill) => (
+                <span class="about-skill grid place-items-center cursor-pointer">
+                  <Icon name={skill} />
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </FadeElement>
   </Container>
 </section>
 
