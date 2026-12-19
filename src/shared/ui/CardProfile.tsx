@@ -1,4 +1,3 @@
-
 import ProfileCard from '@/*/components/ProfileCard'
 
 // interface CardProfileProps {
@@ -9,9 +8,9 @@ const CardProfile = () => {
   // const { children } = props
 
   return (
-    <div className="max-[820px]:order-2 mx-auto cursor-pointer">
+    <div className="mx-auto cursor-pointer max-[820px]:order-2">
       <ProfileCard
-        backdropColor='#a078ff'
+        backdropColor="#a078ff"
         name="Jesus Chacon"
         title="Frontend Developer"
         handle="chjesus"
@@ -30,13 +29,13 @@ const CardProfile = () => {
         enableMobileTilt={false}
         theme="dark"
         onContactClick={() => {
-          document.getElementById("contact")?.scrollIntoView({
-            behavior: "smooth"
+          document.getElementById('contact')?.scrollIntoView({
+            behavior: 'smooth',
           })
         }}
       />
     </div>
-  );
+  )
 }
 
-export default CardProfile;
+export default CardProfile
