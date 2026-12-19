@@ -1,0 +1,31 @@
+---
+import { EDUCATION_LIST } from '../model/education-list'
+import { Icon } from 'astro-icon/components'
+---
+
+{EDUCATION_LIST.map((item) => (
+  <article class="education__card grid grid-cols-[4rem_1fr] gap-[1.6rem]">
+    <span class="education__card-icon grid h-[4rem] w-[4rem]">
+      <Icon name="mdi:school" />
+    </span>
+    <div>
+      <h3 class="education__card-title">{item.title}</h3>
+      <span class="education__card-period">{item.period}</span>
+      <p class="education__card-info">{item.info}</p>
+      {item.certificateUrl && (
+        <a
+          class="education__card-certificate"
+          href={item.certificateUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver certificado
+        </a>
+      )}
+    </div>
+  </article>
+))}
+
+<style lang="scss">
+  @use '../scss/EducationCard.scss';
+</style>
