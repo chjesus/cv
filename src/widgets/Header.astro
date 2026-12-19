@@ -12,7 +12,7 @@ import { Icon } from 'astro-icon/components'
     <div class="relative">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-grid">
-        <FadeElement client:load>
+        <FadeElement client:only="react">
         <div class="hero-copy relative z-[1] flex flex-col">
           <span class="premium-badge">Hola</span>
           <h1 class="hero-title premium-display">
@@ -39,7 +39,7 @@ import { Icon } from 'astro-icon/components'
           aria-label="Ilustración del espacio de trabajo del desarrollador"
           role="img"
         >
-          <FadeElement client:load>
+          <FadeElement client:only="react">
             <div class="hero-visual__inner glass-card">
               <div class="hero-visual__wash"></div>
               <IMAGEHEADER class="hero-visual__image" />

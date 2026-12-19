@@ -20,7 +20,7 @@ const skills = [
 
 <section class="premium-section about" id="about">
   <Container class="!max-w-[1280px]">
-    <FadeElement client:load>
+    <FadeElement client:only="react">
       <div class="about-grid grid-cols-[minmax(28rem,5fr)_minmax(0,7fr)] max-[820px]:grid-cols-1">
         <CardProfile client:load />
         <div class="about-content flex flex-col gap-[2.4rem] max-[820px]:order-1">
