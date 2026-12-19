@@ -65,6 +65,12 @@
   }
 }
 
+@layer components {
+  .primary-color {
+    color: var(--primary);
+  }
+}
+
 @layer utilities {
   .premium-section {
     position: relative;
