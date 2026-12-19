@@ -1,12 +1,6 @@
 import ProfileCard from '@/*/components/ProfileCard'
 
-// interface CardProfileProps {
-//   children: React.ReactNode
-// }
-
 const CardProfile = () => {
-  // const { children } = props
-
   return (
     <div className="mx-auto cursor-pointer max-[820px]:order-2">
       <ProfileCard
@@ -17,7 +11,6 @@ const CardProfile = () => {
         status="Online"
         contactText="Contacto"
         avatarUrl="/img/profile.png"
-        // iconUrl="/assets/demo/iconpattern.png"
         holo={0.8}
         glare={0.5}
         tiltStrength={12}
