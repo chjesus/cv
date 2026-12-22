@@ -1,0 +1,49 @@
+---
+import { Icon } from 'astro-icon/components'
+
+interface ServiceCardProps {
+  title: string
+  description: string
+  iconName: string
+  items: string[]
+}
+
+const { iconName, title, description, items } = Astro.props as ServiceCardProps
+---
+
+<article class:list={['service__card glass-card flex min-h-[38rem] flex-col']}>
+  <div class="glow-overlay" />
+  <div class="service__card-border__top" />
+  <span class="service__card-icon relative z-[2] grid h-[5.6rem] w-[5.6rem] place-items-center">
+    <Icon name={iconName} />
+  </span>
+  <h3 class="service__card-title">{title}</h3>
+  <p class="service__card-info">{description}</p>
+  <ul class="relative z-[2] grid gap-[1.2rem]">
+    {items.map((item) => (
+      <li class="flex items-center gap-[1.2rem]">
+        <Icon class="text-3xl primary-color" name="mdi:keyboard-arrow-right" />
+        {item}
+      </li>
+    ))}
+  </ul>
+</article>
+
+<style lang="scss">
+  @use '../scss/ServiceCard.scss';
+</style>
+
+<script>
+  const serviceCards = document.querySelectorAll('.service__card')
+
+  serviceCards.forEach((card) => {
+    if (!(card instanceof HTMLElement)) return
+
+    card.addEventListener('mousemove', (event) => {
+      const rect = card.getBoundingClientRect()
+
+      card.style.setProperty('--mouse-x', `${event.clientX - rect.left}px`)
+      card.style.setProperty('--mouse-y', `${event.clientY - rect.top}px`)
+    })
+  })
+</script>
