@@ -1,6 +1,6 @@
 ---
 import Container from '@app/layout/ui/Container.astro'
-import { Icon } from 'astro-icon/components'
+import ContactLink from '@widgets/ui/ContactLink.astro'
 ---
 
 <section class="premium-section contact" id="contact">
@@ -21,37 +21,29 @@ import { Icon } from 'astro-icon/components'
 
       <ul class="contact-links" role="list">
         <li>
-          <a
-            class="contact-link contact-link--primary"
+          <ContactLink
+            iconName="mdi:email"
+            label="Correo electrónico"
+            detail="chjesussao@gmail.com"
             href="mailto:chjesussao@gmail.com"
-          >
-            <Icon name="mdi:email" aria-hidden="true" />
-            <span>
-              <strong>Correo electrónico</strong>
-              <span class="contact-link__detail">chjesussao@gmail.com</span>
-            </span>
-          </a>
+            className="contact__link--primary"
+          />
         </li>
         <li>
-          <a
-            class="contact-link"
+          <ContactLink
+            iconName="mdi:linkedin"
+            label="LinkedIn"
+            detail="Conecta conmigo"
             href="https://www.linkedin.com/in/chjesus-dev/"
-          >
-            <Icon name="mdi:linkedin" aria-hidden="true" />
-            <span>
-              <strong>LinkedIn</strong>
-              <span class="contact-link__detail">Conecta conmigo</span>
-            </span>
-          </a>
+          />
         </li>
         <li>
-          <a class="contact-link" href="https://github.com/chjesus">
-            <Icon name="mdi:github" aria-hidden="true" />
-            <span>
-              <strong>GitHub</strong>
-              <span class="contact-link__detail">Explora mis repositorios</span>
-            </span>
-          </a>
+          <ContactLink
+            iconName="mdi:github"
+            label="GitHub"
+            detail="Explora mis repositorios"
+            href="https://github.com/chjesus"
+          />
         </li>
       </ul>
     </div>

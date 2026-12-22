@@ -1,0 +1,48 @@
+.contact__link {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1.4rem;
+  min-height: 4.4rem;
+  padding: 1.4rem 1.8rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 1.2rem;
+  background: var(--surface-container);
+  color: var(--text-primary);
+  font-family: var(--font-inter);
+  font-size: 1.6rem;
+  line-height: 1.45;
+  text-decoration: none;
+
+  &:hover {
+    border-color: var(--primary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+  }
+
+  &-detail {
+    display: block;
+    color: var(--text-muted);
+    font-size: 1.4rem;
+    overflow-wrap: anywhere;
+  }
+
+  &--primary {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--bg-obsidian);
+
+    &:hover {
+      border-color: var(--magenta-spark);
+      background: var(--magenta-spark);
+    }
+
+    svg,
+    .contact__link-detail {
+      color: inherit;
+    }
+  }
+}

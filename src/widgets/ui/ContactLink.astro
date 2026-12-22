@@ -1,0 +1,31 @@
+---
+import { Icon } from 'astro-icon/components'
+
+interface ContactLinkProps {
+  href: string
+  label: string
+  detail: string
+  iconName: string
+  className?: string
+}
+
+const { iconName, label, detail, href, className } =
+  Astro.props as ContactLinkProps
+---
+
+<a
+  class:list={['contact__link', className]}
+  href={href}
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <Icon class="text-5xl primary-color" name={iconName} aria-hidden="true" />
+  <span>
+    <strong>{label}</strong>
+    <span class="contact__link-detail">{detail}</span>
+  </span>
+</a>
+
+<style lang="scss">
+  @use './scss/ContactLinks.scss';
+</style>
