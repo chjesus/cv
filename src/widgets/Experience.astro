@@ -2,20 +2,21 @@
 import Container from '@app/layout/ui/Container.astro'
 import WorkExperienceCard from '@entities/work-experience/ui/WorkExperienceCard.astro'
 import EducationCard from '@entities/education/ui/EducationCard.astro'
+import Badge from '@shared/ui/Badge.astro'
 ---
 
 <section class="premium-section experience" id="experience">
   <Container class="!max-w-[1280px]">
     <div class="experience-content grid grid-cols-2 max-[820px]:grid-cols-1">
       <div class="flex flex-col items-start gap-[2.4rem]">
-        <span class="premium-badge">Experiencia</span>
+        <Badge text="Experiencia"/>
         <h2 class="premium-title">Experiencia Laboral</h2>
         <div class="mt-[1.2rem] grid gap-[3.2rem]">
           <WorkExperienceCard />
         </div>
       </div>
       <div class="flex flex-col items-start gap-[2.4rem]">
-        <span class="premium-badge">Educación</span>
+        <Badge text="Educación"/>
         <h2 class="premium-title">Mi Educación</h2>
         <div class="mt-[1.2rem] grid gap-[3.2rem]">
           <EducationCard />

@@ -1,13 +1,15 @@
 ---
 import Container from '@app/layout/ui/Container.astro'
-import { TESTIMONIAL_LIST } from '@entities/testimonial/model/testimonial-list'
 import TestimonialCard from '@entities/testimonial/ui/TestimonialCard.astro'
+import Badge from '@shared/ui/Badge.astro'
+
+import { TESTIMONIAL_LIST } from '@entities/testimonial/model/testimonial-list'
 ---
 
 <section class="premium-section testimonials" id="testimonials">
   <Container class="!max-w-[1280px]">
     <div class="testimonials-header mb-[6.4rem] flex flex-col gap-[1.6rem]">
-      <span class="premium-badge">Testimonios</span>
+      <Badge text="Testimonios" />
       <h2 class="testimonials-header__title premium-title">
         Testimonios que Hablan de <span class="text-luminous">Resultados</span>
       </h2>

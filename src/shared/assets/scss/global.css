@@ -77,35 +77,6 @@
     padding-block: clamp(9rem, 9vw, 12rem);
   }
 
-  .premium-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.8rem;
-    width: fit-content;
-    padding: 0.7rem 1.2rem;
-    border: 1px solid rgba(208, 188, 255, 0.3);
-    border-radius: 999px;
-    background: rgba(208, 188, 255, 0.1);
-    box-shadow: 0 0 10px rgba(160, 120, 255, 0.1);
-    color: var(--primary);
-    font-family: var(--font-jetbrains-mono);
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0.2em;
-    line-height: 1;
-    text-transform: uppercase;
-    backdrop-filter: blur(12px);
-  }
-
-  .premium-badge::before {
-    content: '';
-    width: 0.6rem;
-    height: 0.6rem;
-    border-radius: 999px;
-    background: var(--primary);
-    box-shadow: 0 0 12px rgba(208, 188, 255, 0.75);
-  }
-
   .premium-title {
     margin: 0;
     color: var(--text-primary);

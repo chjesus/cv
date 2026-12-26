@@ -1,13 +1,14 @@
 ---
 import Container from '@app/layout/ui/Container.astro'
 import ProjectCard from '@entities/project/ui/ProjectCard.astro'
+import Badge from '@shared/ui/Badge.astro'
 import { PROJECTS_LIST } from '@entities/project/model/project-list'
 ---
 
 <section class="premium-section portfolio" id="portfolio">
   <Container class="!max-w-[1280px]">
     <div class="mb-[6.4rem] flex flex-col items-start gap-[1.6rem]">
-      <span class="premium-badge">Portafolio</span>
+      <Badge text="Portafolio" />
       <h2 class="premium-title">
         Explora Mi <span class="text-luminous">Portafolio Digital</span>
       </h2>

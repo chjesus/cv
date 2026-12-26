@@ -1,6 +1,7 @@
 ---
 import CardProfile from '@shared/ui/CardProfile'
 import Container from '@app/layout/ui/Container.astro'
+import Badge from '@shared/ui/Badge.astro'
 import { Icon } from 'astro-icon/components'
 
 const skills = [
@@ -22,7 +23,7 @@ const skills = [
     <div class="about-grid grid-cols-[minmax(28rem,5fr)_minmax(0,7fr)] max-[820px]:grid-cols-1">
       <CardProfile client:load />
       <div class="about-content flex flex-col gap-[2.4rem] max-[820px]:order-1">
-        <span class="premium-badge">Sobre mí</span>
+        <Badge text="Sobre mí" />
         <h2 class="premium-title">
           <span class="text-luminous">JESÚS</span> CHACÓN
         </h2>
