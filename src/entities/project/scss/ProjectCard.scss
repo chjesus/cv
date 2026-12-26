@@ -1,69 +1,71 @@
-.card-project {
+.card__project {
   border-radius: 1.6rem;
   background: rgba(26, 20, 48, 0.7);
 
-  &__image {
-    background: var(--surface-container);
+  &-header {
+    overflow: hidden;
 
-    img {
+    &__img {
       transition: transform 0.5s ease;
     }
 
-    div {
+    &__overlay {
       background: linear-gradient(0deg, var(--surface), transparent);
       opacity: 0.6;
     }
   }
 
-  &:hover &__image img {
+  &:hover &-header__img {
     transform: scale(1.1);
   }
 
-  &__date {
-    color: var(--text-muted);
-    font-size: 1.2rem;
-    line-height: 1;
-  }
-
-  h3 {
-    margin: 1.2rem 0 0.8rem;
-    color: var(--text-primary);
-    font-family: var(--font-sora);
-    font-size: 1.9rem;
-    font-weight: 700;
-    line-height: 1.25;
-  }
-
-  p {
-    margin: 0 0 1.6rem;
-    color: var(--text-muted);
-    font-size: 1.4rem;
-  }
-
-  &__tech-icon {
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 0.8rem;
-    background: var(--surface-container);
-    font-size: 2rem;
-    transition: transform 0.3s ease;
-
-    &:hover {
-      transform: scale(1.1);
+  &-body {
+    &__date {
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      line-height: 1;
     }
-  }
 
-  &__link {
-    color: var(--primary);
-    font-size: 1.4rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-    text-transform: uppercase;
-    transition: color 0.2s ease;
+    &__title {
+      margin: 1.2rem 0 0.8rem;
+      color: var(--text-primary);
+      font-family: var(--font-sora);
+      font-size: 1.9rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
 
-    &:hover,
-    &:focus-visible {
-      color: var(--magenta-spark);
+    &__text {
+      margin: 0 0 1.6rem;
+      color: var(--text-muted);
+      font-size: 1.4rem;
+    }
+
+    &__tech__icon {
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 0.8rem;
+      background: var(--surface-container);
+      font-size: 2rem;
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: scale(1.1);
+        cursor: pointer;
+      }
+    }
+
+    &__link {
+      color: var(--primary);
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+      &:hover,
+      &:focus-visible {
+        color: var(--magenta-spark);
+      }
     }
   }
 }

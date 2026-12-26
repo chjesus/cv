@@ -6,14 +6,14 @@ import { PROJECTS_LIST } from '@entities/project/model/project-list'
 
 <section class="premium-section portfolio" id="portfolio">
   <Container class="!max-w-[1280px]">
-    <div class="portfolio-header mb-[6.4rem] flex flex-col items-start gap-[1.6rem]">
+    <div class="mb-[6.4rem] flex flex-col items-start gap-[1.6rem]">
       <span class="premium-badge">Portafolio</span>
       <h2 class="premium-title">
         Explora Mi <span class="text-luminous">Portafolio Digital</span>
       </h2>
     </div>
 
-    <div class="portfolio-grid grid grid-cols-[repeat(auto-fit,minmax(min(100%,32rem),1fr))] gap-[2.4rem] max-[640px]:grid-cols-1">
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,32rem),1fr))] gap-[2.4rem] max-[640px]:grid-cols-1">
       {PROJECTS_LIST.map((project, index) => (
         <ProjectCard
           project={project}
