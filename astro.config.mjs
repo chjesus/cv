@@ -1,7 +1,6 @@
 import react from '@astrojs/react'
 import sitemap from '@astrojs/sitemap'
 import vercel from '@astrojs/vercel'
-import sanity from '@sanity/astro'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig, fontProviders } from 'astro/config'
 import icon from 'astro-icon'
@@ -28,13 +27,6 @@ export default defineConfig({
     icon(),
     sitemap({
       filter: (page) => !page.includes('/admin'),
-    }),
-    sanity({
-      projectId: 'd1c9n3s6',
-      dataset: 'production',
-      apiVersion: '2026-10-01',
-      useCdn: true,
-      studioBasePath: '/admin',
     }),
     react(),
   ],
